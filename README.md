@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** The code of `ng-hub-ui-signature` lives in [`hub-ui`](https://github.com/hub-env/hub-ui/tree/main/projects/signature), with the other Hub UI packages. Issues and pull requests go there. The npm package is the same.
+
 # ng-hub-ui-signature
 
 SVG-backed signature field for Angular forms. It records mouse, touch and pen input through Pointer Events — or arrow keys and Space, for signing without a pointer — stores a scalable SVG in the form model and can export the rendered canvas as PNG.
